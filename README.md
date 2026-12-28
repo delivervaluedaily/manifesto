@@ -22,7 +22,7 @@ The single most important technique is to repeatedly choose features _smaller_ t
 
 To make this choice, you often need to be close to users - for example in direct contact with them. It also requires a certain level of confidence - do what it takes to develop this if you think you're low.
 
-## But... what about [https://agilemanifesto.org/](https://agilemanifesto.org/)?
+## But... what about [agilemanifesto.org](https://agilemanifesto.org/)?
 
 - <span class="li-emoji">🧩</span> <span class="li-content">Delivering value daily is compatible with the original 12 principles (mostly)</span>
 
